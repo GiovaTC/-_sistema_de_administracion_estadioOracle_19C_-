@@ -33,4 +33,15 @@ public class EstadioService {
     {
         return repository.save(estadio);
     }
-}
+
+    public void eliminar(Long id)
+    {
+        if (!repository.existsById(id))
+        {
+            throw new RuntimeException(
+                    "ESTADIO no encontrado!");
+        }
+
+        repository.deleteById(id);
+    }
+}   
