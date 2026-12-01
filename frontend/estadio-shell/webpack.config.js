@@ -1,15 +1,19 @@
-const { shareAll, withModuleFederationPlugin } = require('@angular-architects/module-federation/webpack');
+const { shareAll, withModuleFederationPlugin } 
+= require('@angular-architects/module-federation/webpack');
 
-module.exports = withModuleFederationPlugin({
-
-  name: 'estadio-shell',
-
-  exposes: {
-    './Component': './src\app\app.component.ts',
+module.exports = {
+  remotes: {
+    dashboard: 'http://localhost:4201/remoteEntry.js',
+    reservas: 'http://localhost:4202/remoteEntry.js',
+    eventos: 'http://localhost:4203/remoteEntry.js',
+    mantenimiento: 'http://localhost:4204/remoteEntry.js'
   },
 
   shared: {
-    ...shareAll({ singleton: true, strictVersion: true, requiredVersion: 'auto' }),
-  },
-
-});
+    ...shareAll({
+      singleton: true,
+      strictVersion: true,
+      requiredVersion: 'auto'
+    })
+  }
+};
