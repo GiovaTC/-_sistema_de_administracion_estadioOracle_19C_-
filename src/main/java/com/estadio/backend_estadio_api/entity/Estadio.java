@@ -79,5 +79,5 @@ public class Estadio {
 
     public void setFechaRegistro(LocalDate fechaRegistro) {
         this.fechaRegistro = fechaRegistro;
-    }   
+    }
 }
