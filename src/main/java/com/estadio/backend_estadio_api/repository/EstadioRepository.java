@@ -1,5 +1,8 @@
 package com.estadio.backend_estadio_api.repository;
 
-public class EstadioRepository {
-    // 
+import com.estadio.backend_estadio_api.entity.Estadio;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface EstadioRepository extends JpaRepository<Estadio, Long>{
+    //
 }
