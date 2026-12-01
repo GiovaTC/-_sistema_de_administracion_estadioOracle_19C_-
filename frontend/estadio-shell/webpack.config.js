@@ -1,19 +1,56 @@
-const { shareAll, withModuleFederationPlugin } 
-= require('@angular-architects/module-federation/webpack');
+
+const webpack = require('webpack');
+
+const ModuleFederationPlugin =
+    webpack.container.ModuleFederationPlugin;
 
 module.exports = {
-  remotes: {
-    dashboard: 'http://localhost:4201/remoteEntry.js',
-    reservas: 'http://localhost:4202/remoteEntry.js',
-    eventos: 'http://localhost:4203/remoteEntry.js',
-    mantenimiento: 'http://localhost:4204/remoteEntry.js'
-  },
+    output: {
+        uniqueName: 'estadioShell',
+        publicPath: 'auto'
+    },
 
-  shared: {
-    ...shareAll({
-      singleton: true,
-      strictVersion: true,
-      requiredVersion: 'auto'
-    })
-  }
+    optimization: {
+        runtimeChunk: false
+    },
+
+    plugins: [
+        new ModuleFederationPlugin({
+            name: 'estadioShell',
+
+            remotes: {},
+
+            shared: {
+                '@angular/core': {
+                    singleton: true,
+                    strictVersion: true,
+                    requiredVersion: 'auto'
+                },
+
+                '@angular/common': {
+                    singleton: true,
+                    strictVersion: true,
+                    requiredVersion: 'auto'
+                },
+
+                '@angular/common/http': {
+                    singleton: true,
+                    strictVersion: true,
+                    requiredVersion: 'auto'
+                },
+
+                '@angular/router': {
+                    singleton: true,
+                    strictVersion: true,
+                    requiredVersion: 'auto'
+                },
+
+                'rxjs': {
+                    singleton: true,
+                    strictVersion: true,
+                    requiredVersion: 'auto'
+                }
+            }
+        })
+    ]
 };
