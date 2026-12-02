@@ -1,15 +1,23 @@
-const { shareAll, withModuleFederationPlugin } = require('@angular-architects/module-federation/webpack');
+
+const {
+  shareAll,
+  withModuleFederationPlugin
+} = require('@angular-architects/module-federation/webpack');
 
 module.exports = withModuleFederationPlugin({
 
-  name: 'estadio-eventos',
+  name: 'eventos',
 
   exposes: {
-    './Component': './src\app\app.component.ts',
+    './Module': './src/app/remote-entry/entry.module.ts'
   },
 
   shared: {
-    ...shareAll({ singleton: true, strictVersion: true, requiredVersion: 'auto' }),
-  },
+    ...shareAll({
+      singleton: true,
+      strictVersion: true,
+      requiredVersion: 'auto'
+    })
+  }
 
 });
