@@ -1,0 +1,45 @@
+<div class="container">
+
+  <h1>Administración de Estadios</h1>
+
+  <p>Panel administrativo deportivo</p>
+
+  <div class="card">
+
+    <h2>Estadios registrados</h2>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Ciudad</th>
+          <th>Capacidad</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let estadio of estadios">
+
+          <td>{{ estadio.id }}</td>
+
+          <td>{{ estadio.nombre }}</td>
+
+          <td>{{ estadio.ciudad }}</td>
+
+          <td>{{ estadio.capacidad }}</td>
+
+          <td>{{ estadio.estado }}</td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>  
