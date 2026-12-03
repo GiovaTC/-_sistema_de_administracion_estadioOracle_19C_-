@@ -9,7 +9,7 @@ import { Estadio } from '../models/estadio.model';
 })
 export class EstadioService {
 
-  private apiUrl = 'http://localhost:4201/api/estadios';
+  private apiUrl = 'http://localhost:8080/api/estadios';
 
   constructor(private http: HttpClient) {}
 
