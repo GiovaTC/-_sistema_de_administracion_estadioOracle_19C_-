@@ -54,6 +54,6 @@ public class EstadioController
     @DeleteMapping("/{id}")
     public void eliminar(@PathVariable Long id)
     {
-        service.eliminar(id);   
+        service.eliminar(id);
     }
 }
