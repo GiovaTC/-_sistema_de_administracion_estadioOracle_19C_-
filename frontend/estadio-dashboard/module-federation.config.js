@@ -6,7 +6,7 @@ module.exports = {
   name: 'dashboard',
 
   exposes: {
-    './Module': './src/app/remote-entry/entry.module.ts'
+     './Routes': './src/app/app.routes.ts'
   },
 
   shared: {

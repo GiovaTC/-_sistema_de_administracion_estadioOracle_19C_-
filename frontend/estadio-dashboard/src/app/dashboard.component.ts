@@ -6,10 +6,10 @@ import {
 } from '../app/services/estadio.service';
 
 @Component({
-  selector: 'app-estadio-dashboard',
+  selector: 'app-dashboard',
   standalone: true,
   imports: [CommonModule],
-  templateUrl: './estadio-dashboard.component.html'
+  templateUrl: '../dashboard.component.html'
 })
 export class EstadioDashboardComponent
   implements OnInit {

@@ -6,31 +6,36 @@ export const routes: Routes = [
   {
     path: 'dashboard',
     loadChildren: () =>
-      import('dashboard/Module').then(m => m.RemoteEntryModule)
+      import('dashboard/Routes').then(m => m.DASHBOARD_ROUTES)
   },
-
+/*
   {
     path: 'reservas',
     loadChildren: () =>
-      import('reservas/Module').then(m => m.RemoteEntryModule)
+      import('reservas/Routes').then(m => m.RESERVAS_ROUTES)
   },
 
   {
     path: 'eventos',
     loadChildren: () =>
-      import('eventos/Module').then(m => m.RemoteEntryModule)
-  },
+      import('eventos/Routes').then(m => m.EVENTOS_ROUTES)
+  },*/
 
   {
     path: 'mantenimiento',
     loadChildren: () =>
-      import('mantenimiento/Module').then(m => m.RemoteEntryModule)
+      import('mantenimiento/Routes').then(m => m.MANTENIMIENTO_ROUTES)
   },
 
   {
     path: '',
     redirectTo: 'dashboard',
     pathMatch: 'full'
+  },
+
+  {
+    path: '**',
+    redirectTo: 'dashboard'
   }
 
 ];
