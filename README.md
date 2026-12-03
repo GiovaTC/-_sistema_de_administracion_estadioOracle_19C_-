@@ -5,7 +5,10 @@
 
 <img width="2549" height="1037" alt="image" src="https://github.com/user-attachments/assets/fd4a6a5b-5218-47b9-aeac-5f05ca7ac523" />
 
-<img width="1016" height="659" alt="image" src="https://github.com/user-attachments/assets/3136c972-336d-446a-b493-e17300a9f0fa" />    
+<img width="1016" height="659" alt="image" src="https://github.com/user-attachments/assets/3136c972-336d-446a-b493-e17300a9f0fa" />   
+
+<img width="1354" height="767" alt="image" src="https://github.com/user-attachments/assets/17259d05-11ac-4d8b-95c1-84286231f269" />
+    
 ## 1. Descripción del proyecto
 
 Sistema web Full Stack para administrar integralmente un estadio de fútbol mediante una arquitectura de microservicios frontend (Microfrontend).
